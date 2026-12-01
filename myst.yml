@@ -2,7 +2,7 @@
 version: 1
 project:
   id: 6384ca09-0a3a-4535-a314-07fa794230da
-  name: Crevmath
+  title: Crevmath
   description: |
     Demo Code for Comprehensive Assessment of Stress Calculations for Crevasse Depths and Testing with Crevasse Penetration as Damage
   authors:
