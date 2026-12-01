@@ -1,0 +1,22 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 6384ca09-0a3a-4535-a314-07fa794230da
+  authors:
+    - Benjamin Reynolds
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: 2i2c-org/ghub-crevmath-tool
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  binder: https://mybinder.org
+  toc:
+    - file: main.md
+site:
+  template: book-theme
+  options:
+    logo_text: Crevmath
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
