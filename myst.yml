@@ -13,6 +13,7 @@ project:
   binder: https://mybinder.org
   toc:
     - file: main.md
+    - file: tool.ipynb
 site:
   template: book-theme
   options:
