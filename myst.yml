@@ -13,7 +13,10 @@ project:
   # authors: []
   github: 2i2c-org/ghub-crevmath-tool
   # To autogenerate a Table of Contents, run "myst init --write-toc"
-  binder: https://mybinder.org
+  binder: &binder https://mybinder.org
+  jupyter:
+    binder:
+      url: *binder
   toc:
     - file: main.md
     - file: tool.ipynb
